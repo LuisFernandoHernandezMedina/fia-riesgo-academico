@@ -1,0 +1,9 @@
+escenario,variable,grupo,n,reprobados_reales,recall,f1
+temprano,sex,F,80,10,0.6,0.5217
+temprano,sex,M,50,10,0.6,0.5455
+temprano,address,R,33,9,0.4444,0.4
+temprano,address,U,97,11,0.7273,0.64
+con_parciales,sex,F,80,10,0.9,0.72
+con_parciales,sex,M,50,10,0.8,0.5926
+con_parciales,address,R,33,9,1.0,0.8182
+con_parciales,address,U,97,11,0.7273,0.5333
