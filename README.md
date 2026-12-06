@@ -27,13 +27,15 @@ pip install -r requirements.txt
 ## Ejecución
 
 ```bash
-python -m src.train        # entrena, evalúa y genera reportes y modelos (~1 min)
-pytest -v                  # casos representativos y casos límite
-streamlit run app.py       # demo interactiva
+python -m src.train              # entrena, evalúa y genera reportes y modelos (~10 s)
+python -m pytest -v              # casos representativos y casos límite
+python -m streamlit run app.py   # demo interactiva
 python -m src.predict --escenario temprano --absences 20 --failures 2   # predicción por consola
 ```
 
-> Los modelos (`models/*.joblib`) no se versionan, así que hay que ejecutar `python -m src.train` **antes** de `pytest`, la demo o `src.predict`.
+> Los modelos (`models/*.joblib`) no se versionan, así que hay que ejecutar `python -m src.train` **antes** de `python -m pytest`, la demo o `src.predict`.
+
+Se usa `python -m` porque en Windows la carpeta de scripts de pip puede no estar en el PATH.
 
 El dataset ya viene incluido en `data/raw/student-por.csv`. Si se borra, `src.train` lo vuelve a descargar con `ucimlrepo`. Si la descarga falla, baja el zip desde la página de UCI y copia `student-por.csv` en `data/raw/`.
 
@@ -65,6 +67,8 @@ Métricas del conjunto de prueba (clase positiva = reprueba). La tabla completa 
 - La línea base tiene 84.6 % de accuracy sin detectar a ningún reprobado, lo que muestra por qué el accuracy no basta como métrica.
 - Sin calificaciones, el mejor modelo detecta 12 de los 20 reprobados. Con G1 y G2 detecta 17 de 20.
 - En el escenario `con_parciales` la regresión logística obtiene mejor F1 en prueba, pero se mantiene Random Forest porque la elección se hace con validación cruzada y no con el conjunto de prueba. La diferencia entre ambos es menor que la desviación estándar de la validación cruzada.
+
+Capturas de la demo con casos representativos y límite: `docs/evidencia/`.
 
 ## Salidas
 

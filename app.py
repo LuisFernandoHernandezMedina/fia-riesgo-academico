@@ -30,7 +30,8 @@ with st.form("alumno"):
         "absences": c2.number_input("Faltas", 0, 93, int(d["absences"])),
         "goout": c2.slider("Salidas con amigos (1-5)", 1, 5, int(d["goout"])),
         "higher": c2.selectbox("Quiere estudiar educación superior", ["yes", "no"],
-                               index=0 if d["higher"] == "yes" else 1),
+                               index=0 if d["higher"] == "yes" else 1,
+                               format_func=lambda v: "Sí" if v == "yes" else "No"),
     }
     if scenario == "con_parciales":
         student["G1"] = c1.number_input("Calificación parcial 1 (0-20)", 0, 20, int(d["G1"]))
