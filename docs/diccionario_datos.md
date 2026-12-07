@@ -22,7 +22,7 @@
 | guardian | categórica | Tutor | mother, father, other |
 | traveltime | ordinal | Tiempo de traslado | 1 (<15 min) … 4 (>1 h) |
 | studytime | ordinal | Estudio semanal | 1 (<2 h) … 4 (>10 h) |
-| failures | numérica | Materias reprobadas antes | 0-3 (4 = 3 o más) |
+| failures | numérica | Materias reprobadas antes | 0-3 |
 | schoolsup | binaria | Apoyo educativo extra de la escuela | yes, no |
 | famsup | binaria | Apoyo educativo de la familia | yes, no |
 | paid | binaria | Clases particulares pagadas | yes, no |
@@ -37,7 +37,7 @@
 | Dalc | ordinal | Consumo de alcohol entre semana | 1-5 |
 | Walc | ordinal | Consumo de alcohol en fin de semana | 1-5 |
 | health | ordinal | Estado de salud autorreportado | 1-5 |
-| absences | numérica | Faltas | 0-93 |
+| absences | numérica | Faltas | 0-32 |
 | G1 | numérica | Calificación del 1er periodo | 0-20 |
 | G2 | numérica | Calificación del 2do periodo | 0-20 |
 | G3 | numérica | Calificación final (solo se usa para crear la etiqueta) | 0-20 |

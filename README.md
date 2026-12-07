@@ -125,3 +125,7 @@ El código, este README y el diccionario de datos se generaron con asistencia de
 ## Fuente y licencia de los datos
 
 Cortez, P. (2008). *Student Performance* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5TG7T. Licencia CC BY 4.0.
+
+## Video
+
+Explicación del proyecto en inglés: [ver en OneDrive](https://1drv.ms/v/c/243f895f17bcca60/IQABkm0s6aDoRa1JEorEHbQJAVUjLqKkKOjwX_eW5EoIn6M?e=LCfePO)
